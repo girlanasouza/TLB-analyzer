@@ -1,0 +1,2465 @@
+Iniciando simulação (modelo sem packing)...
+TLB entries: 16  Page size: 4096  bytes
+chamando acesso para C 17039360
+
+
+--- Acesso 1 ---
+Endereço virtual: 17039360 → Página: 4160
+TLB antes: []
+✗ MISS COMPULSÓRIO na página 4160 (primeiro acesso)
+✓ Página 4160 adicionada na TLB
+TLB depois: [4160]
+
+--- Acesso 2 ---
+Endereço virtual: 17039376 → Página: 4160
+TLB antes: [4160]
+✓ HIT na página 4160
+TLB depois: [4160]
+
+--- Acesso 3 ---
+Endereço virtual: 17039392 → Página: 4160
+TLB antes: [4160]
+✓ HIT na página 4160
+TLB depois: [4160]
+
+--- Acesso 4 ---
+Endereço virtual: 17039408 → Página: 4160
+TLB antes: [4160]
+✓ HIT na página 4160
+TLB depois: [4160]
+
+--- Acesso 5 ---
+Endereço virtual: 17039424 → Página: 4160
+TLB antes: [4160]
+✓ HIT na página 4160
+TLB depois: [4160]
+
+--- Acesso 6 ---
+Endereço virtual: 17039440 → Página: 4160
+TLB antes: [4160]
+✓ HIT na página 4160
+TLB depois: [4160]
+
+--- Acesso 7 ---
+Endereço virtual: 17104896 → Página: 4176
+TLB antes: [4160]
+✗ MISS COMPULSÓRIO na página 4176 (primeiro acesso)
+✓ Página 4176 adicionada na TLB
+TLB depois: [4160, 4176]
+
+--- Acesso 8 ---
+Endereço virtual: 17104912 → Página: 4176
+TLB antes: [4160, 4176]
+✓ HIT na página 4176
+TLB depois: [4160, 4176]
+
+--- Acesso 9 ---
+Endereço virtual: 17104928 → Página: 4176
+TLB antes: [4160, 4176]
+✓ HIT na página 4176
+TLB depois: [4160, 4176]
+
+--- Acesso 10 ---
+Endereço virtual: 17104944 → Página: 4176
+TLB antes: [4160, 4176]
+✓ HIT na página 4176
+TLB depois: [4160, 4176]
+
+--- Acesso 11 ---
+Endereço virtual: 17104960 → Página: 4176
+TLB antes: [4160, 4176]
+✓ HIT na página 4176
+TLB depois: [4160, 4176]
+
+--- Acesso 12 ---
+Endereço virtual: 17104976 → Página: 4176
+TLB antes: [4160, 4176]
+✓ HIT na página 4176
+TLB depois: [4160, 4176]
+
+--- Acesso 13 ---
+Endereço virtual: 17170432 → Página: 4192
+TLB antes: [4160, 4176]
+✗ MISS COMPULSÓRIO na página 4192 (primeiro acesso)
+✓ Página 4192 adicionada na TLB
+TLB depois: [4160, 4176, 4192]
+
+--- Acesso 14 ---
+Endereço virtual: 17170448 → Página: 4192
+TLB antes: [4160, 4176, 4192]
+✓ HIT na página 4192
+TLB depois: [4160, 4176, 4192]
+
+--- Acesso 15 ---
+Endereço virtual: 17170464 → Página: 4192
+TLB antes: [4160, 4176, 4192]
+✓ HIT na página 4192
+TLB depois: [4160, 4176, 4192]
+
+--- Acesso 16 ---
+Endereço virtual: 17170480 → Página: 4192
+TLB antes: [4160, 4176, 4192]
+✓ HIT na página 4192
+TLB depois: [4160, 4176, 4192]
+
+--- Acesso 17 ---
+Endereço virtual: 17170496 → Página: 4192
+TLB antes: [4160, 4176, 4192]
+✓ HIT na página 4192
+TLB depois: [4160, 4176, 4192]
+
+--- Acesso 18 ---
+Endereço virtual: 17170512 → Página: 4192
+TLB antes: [4160, 4176, 4192]
+✓ HIT na página 4192
+TLB depois: [4160, 4176, 4192]
+
+--- Acesso 19 ---
+Endereço virtual: 17235968 → Página: 4208
+TLB antes: [4160, 4176, 4192]
+✗ MISS COMPULSÓRIO na página 4208 (primeiro acesso)
+✓ Página 4208 adicionada na TLB
+TLB depois: [4160, 4176, 4192, 4208]
+
+--- Acesso 20 ---
+Endereço virtual: 17235984 → Página: 4208
+TLB antes: [4160, 4176, 4192, 4208]
+✓ HIT na página 4208
+TLB depois: [4160, 4176, 4192, 4208]
+
+--- Acesso 21 ---
+Endereço virtual: 17236000 → Página: 4208
+TLB antes: [4160, 4176, 4192, 4208]
+✓ HIT na página 4208
+TLB depois: [4160, 4176, 4192, 4208]
+
+--- Acesso 22 ---
+Endereço virtual: 17236016 → Página: 4208
+TLB antes: [4160, 4176, 4192, 4208]
+✓ HIT na página 4208
+TLB depois: [4160, 4176, 4192, 4208]
+
+--- Acesso 23 ---
+Endereço virtual: 17236032 → Página: 4208
+TLB antes: [4160, 4176, 4192, 4208]
+✓ HIT na página 4208
+TLB depois: [4160, 4176, 4192, 4208]
+
+--- Acesso 24 ---
+Endereço virtual: 17236048 → Página: 4208
+TLB antes: [4160, 4176, 4192, 4208]
+✓ HIT na página 4208
+TLB depois: [4160, 4176, 4192, 4208]
+Acessando K 0
+chamando acesso para A 0
+
+
+--- Acesso 25 ---
+Endereço virtual: 0 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208]
+✗ MISS COMPULSÓRIO na página 0 (primeiro acesso)
+✓ Página 0 adicionada na TLB
+TLB depois: [4160, 4176, 4192, 4208, 0]
+
+--- Acesso 26 ---
+Endereço virtual: 1024 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 0]
+
+--- Acesso 27 ---
+Endereço virtual: 2048 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 0]
+
+--- Acesso 28 ---
+Endereço virtual: 3072 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 0]
+chamando acesso para B 262144 
+
+
+--- Acesso 29 ---
+Endereço virtual: 262144 → Página: 64
+TLB antes: [4160, 4176, 4192, 4208, 0]
+✗ MISS COMPULSÓRIO na página 64 (primeiro acesso)
+✓ Página 64 adicionada na TLB
+TLB depois: [4160, 4176, 4192, 4208, 0, 64]
+
+--- Acesso 30 ---
+Endereço virtual: 262148 → Página: 64
+TLB antes: [4160, 4176, 4192, 4208, 0, 64]
+✓ HIT na página 64
+TLB depois: [4160, 4176, 4192, 4208, 0, 64]
+
+--- Acesso 31 ---
+Endereço virtual: 262152 → Página: 64
+TLB antes: [4160, 4176, 4192, 4208, 0, 64]
+✓ HIT na página 64
+TLB depois: [4160, 4176, 4192, 4208, 0, 64]
+
+--- Acesso 32 ---
+Endereço virtual: 262156 → Página: 64
+TLB antes: [4160, 4176, 4192, 4208, 0, 64]
+✓ HIT na página 64
+TLB depois: [4160, 4176, 4192, 4208, 0, 64]
+
+--- Acesso 33 ---
+Endereço virtual: 262160 → Página: 64
+TLB antes: [4160, 4176, 4192, 4208, 0, 64]
+✓ HIT na página 64
+TLB depois: [4160, 4176, 4192, 4208, 0, 64]
+
+--- Acesso 34 ---
+Endereço virtual: 262164 → Página: 64
+TLB antes: [4160, 4176, 4192, 4208, 0, 64]
+✓ HIT na página 64
+TLB depois: [4160, 4176, 4192, 4208, 0, 64]
+Acessando K 4
+chamando acesso para A 16
+
+
+--- Acesso 35 ---
+Endereço virtual: 16 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 0, 64]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 0]
+
+--- Acesso 36 ---
+Endereço virtual: 1040 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 0]
+
+--- Acesso 37 ---
+Endereço virtual: 2064 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 0]
+
+--- Acesso 38 ---
+Endereço virtual: 3088 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 0]
+chamando acesso para B 524288 
+
+
+--- Acesso 39 ---
+Endereço virtual: 524288 → Página: 128
+TLB antes: [4160, 4176, 4192, 4208, 64, 0]
+✗ MISS COMPULSÓRIO na página 128 (primeiro acesso)
+✓ Página 128 adicionada na TLB
+TLB depois: [4160, 4176, 4192, 4208, 64, 0, 128]
+
+--- Acesso 40 ---
+Endereço virtual: 524292 → Página: 128
+TLB antes: [4160, 4176, 4192, 4208, 64, 0, 128]
+✓ HIT na página 128
+TLB depois: [4160, 4176, 4192, 4208, 64, 0, 128]
+
+--- Acesso 41 ---
+Endereço virtual: 524296 → Página: 128
+TLB antes: [4160, 4176, 4192, 4208, 64, 0, 128]
+✓ HIT na página 128
+TLB depois: [4160, 4176, 4192, 4208, 64, 0, 128]
+
+--- Acesso 42 ---
+Endereço virtual: 524300 → Página: 128
+TLB antes: [4160, 4176, 4192, 4208, 64, 0, 128]
+✓ HIT na página 128
+TLB depois: [4160, 4176, 4192, 4208, 64, 0, 128]
+
+--- Acesso 43 ---
+Endereço virtual: 524304 → Página: 128
+TLB antes: [4160, 4176, 4192, 4208, 64, 0, 128]
+✓ HIT na página 128
+TLB depois: [4160, 4176, 4192, 4208, 64, 0, 128]
+
+--- Acesso 44 ---
+Endereço virtual: 524308 → Página: 128
+TLB antes: [4160, 4176, 4192, 4208, 64, 0, 128]
+✓ HIT na página 128
+TLB depois: [4160, 4176, 4192, 4208, 64, 0, 128]
+Acessando K 8
+chamando acesso para A 32
+
+
+--- Acesso 45 ---
+Endereço virtual: 32 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 0, 128]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 0]
+
+--- Acesso 46 ---
+Endereço virtual: 1056 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 0]
+
+--- Acesso 47 ---
+Endereço virtual: 2080 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 0]
+
+--- Acesso 48 ---
+Endereço virtual: 3104 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 0]
+chamando acesso para B 786432 
+
+
+--- Acesso 49 ---
+Endereço virtual: 786432 → Página: 192
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 0]
+✗ MISS COMPULSÓRIO na página 192 (primeiro acesso)
+✓ Página 192 adicionada na TLB
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 0, 192]
+
+--- Acesso 50 ---
+Endereço virtual: 786436 → Página: 192
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 0, 192]
+✓ HIT na página 192
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 0, 192]
+
+--- Acesso 51 ---
+Endereço virtual: 786440 → Página: 192
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 0, 192]
+✓ HIT na página 192
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 0, 192]
+
+--- Acesso 52 ---
+Endereço virtual: 786444 → Página: 192
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 0, 192]
+✓ HIT na página 192
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 0, 192]
+
+--- Acesso 53 ---
+Endereço virtual: 786448 → Página: 192
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 0, 192]
+✓ HIT na página 192
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 0, 192]
+
+--- Acesso 54 ---
+Endereço virtual: 786452 → Página: 192
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 0, 192]
+✓ HIT na página 192
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 0, 192]
+Acessando K 12
+chamando acesso para A 48
+
+
+--- Acesso 55 ---
+Endereço virtual: 48 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 0, 192]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 0]
+
+--- Acesso 56 ---
+Endereço virtual: 1072 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 0]
+
+--- Acesso 57 ---
+Endereço virtual: 2096 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 0]
+
+--- Acesso 58 ---
+Endereço virtual: 3120 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 0]
+chamando acesso para B 1048576 
+
+
+--- Acesso 59 ---
+Endereço virtual: 1048576 → Página: 256
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 0]
+✗ MISS COMPULSÓRIO na página 256 (primeiro acesso)
+✓ Página 256 adicionada na TLB
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 0, 256]
+
+--- Acesso 60 ---
+Endereço virtual: 1048580 → Página: 256
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 0, 256]
+✓ HIT na página 256
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 0, 256]
+
+--- Acesso 61 ---
+Endereço virtual: 1048584 → Página: 256
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 0, 256]
+✓ HIT na página 256
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 0, 256]
+
+--- Acesso 62 ---
+Endereço virtual: 1048588 → Página: 256
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 0, 256]
+✓ HIT na página 256
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 0, 256]
+
+--- Acesso 63 ---
+Endereço virtual: 1048592 → Página: 256
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 0, 256]
+✓ HIT na página 256
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 0, 256]
+
+--- Acesso 64 ---
+Endereço virtual: 1048596 → Página: 256
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 0, 256]
+✓ HIT na página 256
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 0, 256]
+Acessando K 16
+chamando acesso para A 64
+
+
+--- Acesso 65 ---
+Endereço virtual: 64 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 0, 256]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 0]
+
+--- Acesso 66 ---
+Endereço virtual: 1088 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 0]
+
+--- Acesso 67 ---
+Endereço virtual: 2112 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 0]
+
+--- Acesso 68 ---
+Endereço virtual: 3136 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 0]
+chamando acesso para B 1310720 
+
+
+--- Acesso 69 ---
+Endereço virtual: 1310720 → Página: 320
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 0]
+✗ MISS COMPULSÓRIO na página 320 (primeiro acesso)
+✓ Página 320 adicionada na TLB
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 0, 320]
+
+--- Acesso 70 ---
+Endereço virtual: 1310724 → Página: 320
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 0, 320]
+✓ HIT na página 320
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 0, 320]
+
+--- Acesso 71 ---
+Endereço virtual: 1310728 → Página: 320
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 0, 320]
+✓ HIT na página 320
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 0, 320]
+
+--- Acesso 72 ---
+Endereço virtual: 1310732 → Página: 320
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 0, 320]
+✓ HIT na página 320
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 0, 320]
+
+--- Acesso 73 ---
+Endereço virtual: 1310736 → Página: 320
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 0, 320]
+✓ HIT na página 320
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 0, 320]
+
+--- Acesso 74 ---
+Endereço virtual: 1310740 → Página: 320
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 0, 320]
+✓ HIT na página 320
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 0, 320]
+Acessando K 20
+chamando acesso para A 80
+
+
+--- Acesso 75 ---
+Endereço virtual: 80 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 0, 320]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 0]
+
+--- Acesso 76 ---
+Endereço virtual: 1104 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 0]
+
+--- Acesso 77 ---
+Endereço virtual: 2128 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 0]
+
+--- Acesso 78 ---
+Endereço virtual: 3152 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 0]
+chamando acesso para B 1572864 
+
+
+--- Acesso 79 ---
+Endereço virtual: 1572864 → Página: 384
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 0]
+✗ MISS COMPULSÓRIO na página 384 (primeiro acesso)
+✓ Página 384 adicionada na TLB
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 0, 384]
+
+--- Acesso 80 ---
+Endereço virtual: 1572868 → Página: 384
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 0, 384]
+✓ HIT na página 384
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 0, 384]
+
+--- Acesso 81 ---
+Endereço virtual: 1572872 → Página: 384
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 0, 384]
+✓ HIT na página 384
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 0, 384]
+
+--- Acesso 82 ---
+Endereço virtual: 1572876 → Página: 384
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 0, 384]
+✓ HIT na página 384
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 0, 384]
+
+--- Acesso 83 ---
+Endereço virtual: 1572880 → Página: 384
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 0, 384]
+✓ HIT na página 384
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 0, 384]
+
+--- Acesso 84 ---
+Endereço virtual: 1572884 → Página: 384
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 0, 384]
+✓ HIT na página 384
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 0, 384]
+Acessando K 24
+chamando acesso para A 96
+
+
+--- Acesso 85 ---
+Endereço virtual: 96 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 0, 384]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 0]
+
+--- Acesso 86 ---
+Endereço virtual: 1120 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 0]
+
+--- Acesso 87 ---
+Endereço virtual: 2144 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 0]
+
+--- Acesso 88 ---
+Endereço virtual: 3168 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 0]
+chamando acesso para B 1835008 
+
+
+--- Acesso 89 ---
+Endereço virtual: 1835008 → Página: 448
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 0]
+✗ MISS COMPULSÓRIO na página 448 (primeiro acesso)
+✓ Página 448 adicionada na TLB
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 0, 448]
+
+--- Acesso 90 ---
+Endereço virtual: 1835012 → Página: 448
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 0, 448]
+✓ HIT na página 448
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 0, 448]
+
+--- Acesso 91 ---
+Endereço virtual: 1835016 → Página: 448
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 0, 448]
+✓ HIT na página 448
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 0, 448]
+
+--- Acesso 92 ---
+Endereço virtual: 1835020 → Página: 448
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 0, 448]
+✓ HIT na página 448
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 0, 448]
+
+--- Acesso 93 ---
+Endereço virtual: 1835024 → Página: 448
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 0, 448]
+✓ HIT na página 448
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 0, 448]
+
+--- Acesso 94 ---
+Endereço virtual: 1835028 → Página: 448
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 0, 448]
+✓ HIT na página 448
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 0, 448]
+Acessando K 28
+chamando acesso para A 112
+
+
+--- Acesso 95 ---
+Endereço virtual: 112 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 0, 448]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 0]
+
+--- Acesso 96 ---
+Endereço virtual: 1136 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 0]
+
+--- Acesso 97 ---
+Endereço virtual: 2160 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 0]
+
+--- Acesso 98 ---
+Endereço virtual: 3184 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 0]
+chamando acesso para B 2097152 
+
+
+--- Acesso 99 ---
+Endereço virtual: 2097152 → Página: 512
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 0]
+✗ MISS COMPULSÓRIO na página 512 (primeiro acesso)
+✓ Página 512 adicionada na TLB
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 0, 512]
+
+--- Acesso 100 ---
+Endereço virtual: 2097156 → Página: 512
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 0, 512]
+✓ HIT na página 512
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 0, 512]
+
+--- Acesso 101 ---
+Endereço virtual: 2097160 → Página: 512
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 0, 512]
+✓ HIT na página 512
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 0, 512]
+
+--- Acesso 102 ---
+Endereço virtual: 2097164 → Página: 512
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 0, 512]
+✓ HIT na página 512
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 0, 512]
+
+--- Acesso 103 ---
+Endereço virtual: 2097168 → Página: 512
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 0, 512]
+✓ HIT na página 512
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 0, 512]
+
+--- Acesso 104 ---
+Endereço virtual: 2097172 → Página: 512
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 0, 512]
+✓ HIT na página 512
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 0, 512]
+Acessando K 32
+chamando acesso para A 128
+
+
+--- Acesso 105 ---
+Endereço virtual: 128 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 0, 512]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 0]
+
+--- Acesso 106 ---
+Endereço virtual: 1152 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 0]
+
+--- Acesso 107 ---
+Endereço virtual: 2176 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 0]
+
+--- Acesso 108 ---
+Endereço virtual: 3200 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 0]
+chamando acesso para B 2359296 
+
+
+--- Acesso 109 ---
+Endereço virtual: 2359296 → Página: 576
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 0]
+✗ MISS COMPULSÓRIO na página 576 (primeiro acesso)
+✓ Página 576 adicionada na TLB
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 0, 576]
+
+--- Acesso 110 ---
+Endereço virtual: 2359300 → Página: 576
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 0, 576]
+✓ HIT na página 576
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 0, 576]
+
+--- Acesso 111 ---
+Endereço virtual: 2359304 → Página: 576
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 0, 576]
+✓ HIT na página 576
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 0, 576]
+
+--- Acesso 112 ---
+Endereço virtual: 2359308 → Página: 576
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 0, 576]
+✓ HIT na página 576
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 0, 576]
+
+--- Acesso 113 ---
+Endereço virtual: 2359312 → Página: 576
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 0, 576]
+✓ HIT na página 576
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 0, 576]
+
+--- Acesso 114 ---
+Endereço virtual: 2359316 → Página: 576
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 0, 576]
+✓ HIT na página 576
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 0, 576]
+Acessando K 36
+chamando acesso para A 144
+
+
+--- Acesso 115 ---
+Endereço virtual: 144 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 0, 576]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 0]
+
+--- Acesso 116 ---
+Endereço virtual: 1168 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 0]
+
+--- Acesso 117 ---
+Endereço virtual: 2192 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 0]
+
+--- Acesso 118 ---
+Endereço virtual: 3216 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 0]
+chamando acesso para B 2621440 
+
+
+--- Acesso 119 ---
+Endereço virtual: 2621440 → Página: 640
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 0]
+✗ MISS COMPULSÓRIO na página 640 (primeiro acesso)
+✓ Página 640 adicionada na TLB
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 0, 640]
+
+--- Acesso 120 ---
+Endereço virtual: 2621444 → Página: 640
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 0, 640]
+✓ HIT na página 640
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 0, 640]
+
+--- Acesso 121 ---
+Endereço virtual: 2621448 → Página: 640
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 0, 640]
+✓ HIT na página 640
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 0, 640]
+
+--- Acesso 122 ---
+Endereço virtual: 2621452 → Página: 640
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 0, 640]
+✓ HIT na página 640
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 0, 640]
+
+--- Acesso 123 ---
+Endereço virtual: 2621456 → Página: 640
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 0, 640]
+✓ HIT na página 640
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 0, 640]
+
+--- Acesso 124 ---
+Endereço virtual: 2621460 → Página: 640
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 0, 640]
+✓ HIT na página 640
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 0, 640]
+Acessando K 40
+chamando acesso para A 160
+
+
+--- Acesso 125 ---
+Endereço virtual: 160 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 0, 640]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 0]
+
+--- Acesso 126 ---
+Endereço virtual: 1184 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 0]
+
+--- Acesso 127 ---
+Endereço virtual: 2208 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 0]
+
+--- Acesso 128 ---
+Endereço virtual: 3232 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 0]
+chamando acesso para B 2883584 
+
+
+--- Acesso 129 ---
+Endereço virtual: 2883584 → Página: 704
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 0]
+✗ MISS COMPULSÓRIO na página 704 (primeiro acesso)
+✓ Página 704 adicionada na TLB
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 0, 704]
+
+--- Acesso 130 ---
+Endereço virtual: 2883588 → Página: 704
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 0, 704]
+✓ HIT na página 704
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 0, 704]
+
+--- Acesso 131 ---
+Endereço virtual: 2883592 → Página: 704
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 0, 704]
+✓ HIT na página 704
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 0, 704]
+
+--- Acesso 132 ---
+Endereço virtual: 2883596 → Página: 704
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 0, 704]
+✓ HIT na página 704
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 0, 704]
+
+--- Acesso 133 ---
+Endereço virtual: 2883600 → Página: 704
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 0, 704]
+✓ HIT na página 704
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 0, 704]
+
+--- Acesso 134 ---
+Endereço virtual: 2883604 → Página: 704
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 0, 704]
+✓ HIT na página 704
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 0, 704]
+Acessando K 44
+chamando acesso para A 176
+
+
+--- Acesso 135 ---
+Endereço virtual: 176 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 0, 704]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 0]
+
+--- Acesso 136 ---
+Endereço virtual: 1200 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 0]
+
+--- Acesso 137 ---
+Endereço virtual: 2224 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 0]
+
+--- Acesso 138 ---
+Endereço virtual: 3248 → Página: 0
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 0]
+✓ HIT na página 0
+TLB depois: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 0]
+chamando acesso para B 3145728 
+
+
+--- Acesso 139 ---
+Endereço virtual: 3145728 → Página: 768
+TLB antes: [4160, 4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 0]
+✗ MISS COMPULSÓRIO na página 768 (primeiro acesso)
+🚨 TLB CHEIA! Página 4160 foi REMOVIDA
+✓ Página 768 adicionada na TLB
+TLB depois: [4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 0, 768]
+⚠️  ATENÇÃO: Página 4160 foi removida e pode ser necessária novamente!
+
+--- Acesso 140 ---
+Endereço virtual: 3145732 → Página: 768
+TLB antes: [4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 0, 768]
+✓ HIT na página 768
+TLB depois: [4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 0, 768]
+
+--- Acesso 141 ---
+Endereço virtual: 3145736 → Página: 768
+TLB antes: [4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 0, 768]
+✓ HIT na página 768
+TLB depois: [4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 0, 768]
+
+--- Acesso 142 ---
+Endereço virtual: 3145740 → Página: 768
+TLB antes: [4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 0, 768]
+✓ HIT na página 768
+TLB depois: [4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 0, 768]
+
+--- Acesso 143 ---
+Endereço virtual: 3145744 → Página: 768
+TLB antes: [4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 0, 768]
+✓ HIT na página 768
+TLB depois: [4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 0, 768]
+
+--- Acesso 144 ---
+Endereço virtual: 3145748 → Página: 768
+TLB antes: [4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 0, 768]
+✓ HIT na página 768
+TLB depois: [4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 0, 768]
+Acessando K 48
+chamando acesso para A 192
+
+
+--- Acesso 145 ---
+Endereço virtual: 192 → Página: 0
+TLB antes: [4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 0, 768]
+✓ HIT na página 0
+TLB depois: [4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 0]
+
+--- Acesso 146 ---
+Endereço virtual: 1216 → Página: 0
+TLB antes: [4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 0]
+✓ HIT na página 0
+TLB depois: [4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 0]
+
+--- Acesso 147 ---
+Endereço virtual: 2240 → Página: 0
+TLB antes: [4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 0]
+✓ HIT na página 0
+TLB depois: [4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 0]
+
+--- Acesso 148 ---
+Endereço virtual: 3264 → Página: 0
+TLB antes: [4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 0]
+✓ HIT na página 0
+TLB depois: [4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 0]
+chamando acesso para B 3407872 
+
+
+--- Acesso 149 ---
+Endereço virtual: 3407872 → Página: 832
+TLB antes: [4176, 4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 0]
+✗ MISS COMPULSÓRIO na página 832 (primeiro acesso)
+🚨 TLB CHEIA! Página 4176 foi REMOVIDA
+✓ Página 832 adicionada na TLB
+TLB depois: [4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 0, 832]
+⚠️  ATENÇÃO: Página 4176 foi removida e pode ser necessária novamente!
+
+--- Acesso 150 ---
+Endereço virtual: 3407876 → Página: 832
+TLB antes: [4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 0, 832]
+✓ HIT na página 832
+TLB depois: [4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 0, 832]
+
+--- Acesso 151 ---
+Endereço virtual: 3407880 → Página: 832
+TLB antes: [4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 0, 832]
+✓ HIT na página 832
+TLB depois: [4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 0, 832]
+
+--- Acesso 152 ---
+Endereço virtual: 3407884 → Página: 832
+TLB antes: [4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 0, 832]
+✓ HIT na página 832
+TLB depois: [4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 0, 832]
+
+--- Acesso 153 ---
+Endereço virtual: 3407888 → Página: 832
+TLB antes: [4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 0, 832]
+✓ HIT na página 832
+TLB depois: [4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 0, 832]
+
+--- Acesso 154 ---
+Endereço virtual: 3407892 → Página: 832
+TLB antes: [4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 0, 832]
+✓ HIT na página 832
+TLB depois: [4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 0, 832]
+Acessando K 52
+chamando acesso para A 208
+
+
+--- Acesso 155 ---
+Endereço virtual: 208 → Página: 0
+TLB antes: [4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 0, 832]
+✓ HIT na página 0
+TLB depois: [4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 0]
+
+--- Acesso 156 ---
+Endereço virtual: 1232 → Página: 0
+TLB antes: [4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 0]
+✓ HIT na página 0
+TLB depois: [4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 0]
+
+--- Acesso 157 ---
+Endereço virtual: 2256 → Página: 0
+TLB antes: [4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 0]
+✓ HIT na página 0
+TLB depois: [4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 0]
+
+--- Acesso 158 ---
+Endereço virtual: 3280 → Página: 0
+TLB antes: [4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 0]
+✓ HIT na página 0
+TLB depois: [4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 0]
+chamando acesso para B 3670016 
+
+
+--- Acesso 159 ---
+Endereço virtual: 3670016 → Página: 896
+TLB antes: [4192, 4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 0]
+✗ MISS COMPULSÓRIO na página 896 (primeiro acesso)
+🚨 TLB CHEIA! Página 4192 foi REMOVIDA
+✓ Página 896 adicionada na TLB
+TLB depois: [4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 0, 896]
+⚠️  ATENÇÃO: Página 4192 foi removida e pode ser necessária novamente!
+
+--- Acesso 160 ---
+Endereço virtual: 3670020 → Página: 896
+TLB antes: [4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 0, 896]
+✓ HIT na página 896
+TLB depois: [4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 0, 896]
+
+--- Acesso 161 ---
+Endereço virtual: 3670024 → Página: 896
+TLB antes: [4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 0, 896]
+✓ HIT na página 896
+TLB depois: [4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 0, 896]
+
+--- Acesso 162 ---
+Endereço virtual: 3670028 → Página: 896
+TLB antes: [4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 0, 896]
+✓ HIT na página 896
+TLB depois: [4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 0, 896]
+
+--- Acesso 163 ---
+Endereço virtual: 3670032 → Página: 896
+TLB antes: [4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 0, 896]
+✓ HIT na página 896
+TLB depois: [4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 0, 896]
+
+--- Acesso 164 ---
+Endereço virtual: 3670036 → Página: 896
+TLB antes: [4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 0, 896]
+✓ HIT na página 896
+TLB depois: [4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 0, 896]
+Acessando K 56
+chamando acesso para A 224
+
+
+--- Acesso 165 ---
+Endereço virtual: 224 → Página: 0
+TLB antes: [4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 0, 896]
+✓ HIT na página 0
+TLB depois: [4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 0]
+
+--- Acesso 166 ---
+Endereço virtual: 1248 → Página: 0
+TLB antes: [4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 0]
+✓ HIT na página 0
+TLB depois: [4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 0]
+
+--- Acesso 167 ---
+Endereço virtual: 2272 → Página: 0
+TLB antes: [4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 0]
+✓ HIT na página 0
+TLB depois: [4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 0]
+
+--- Acesso 168 ---
+Endereço virtual: 3296 → Página: 0
+TLB antes: [4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 0]
+✓ HIT na página 0
+TLB depois: [4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 0]
+chamando acesso para B 3932160 
+
+
+--- Acesso 169 ---
+Endereço virtual: 3932160 → Página: 960
+TLB antes: [4208, 64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 0]
+✗ MISS COMPULSÓRIO na página 960 (primeiro acesso)
+🚨 TLB CHEIA! Página 4208 foi REMOVIDA
+✓ Página 960 adicionada na TLB
+TLB depois: [64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 0, 960]
+⚠️  ATENÇÃO: Página 4208 foi removida e pode ser necessária novamente!
+
+--- Acesso 170 ---
+Endereço virtual: 3932164 → Página: 960
+TLB antes: [64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 0, 960]
+✓ HIT na página 960
+TLB depois: [64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 0, 960]
+
+--- Acesso 171 ---
+Endereço virtual: 3932168 → Página: 960
+TLB antes: [64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 0, 960]
+✓ HIT na página 960
+TLB depois: [64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 0, 960]
+
+--- Acesso 172 ---
+Endereço virtual: 3932172 → Página: 960
+TLB antes: [64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 0, 960]
+✓ HIT na página 960
+TLB depois: [64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 0, 960]
+
+--- Acesso 173 ---
+Endereço virtual: 3932176 → Página: 960
+TLB antes: [64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 0, 960]
+✓ HIT na página 960
+TLB depois: [64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 0, 960]
+
+--- Acesso 174 ---
+Endereço virtual: 3932180 → Página: 960
+TLB antes: [64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 0, 960]
+✓ HIT na página 960
+TLB depois: [64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 0, 960]
+Acessando K 60
+chamando acesso para A 240
+
+
+--- Acesso 175 ---
+Endereço virtual: 240 → Página: 0
+TLB antes: [64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 0, 960]
+✓ HIT na página 0
+TLB depois: [64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 0]
+
+--- Acesso 176 ---
+Endereço virtual: 1264 → Página: 0
+TLB antes: [64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 0]
+✓ HIT na página 0
+TLB depois: [64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 0]
+
+--- Acesso 177 ---
+Endereço virtual: 2288 → Página: 0
+TLB antes: [64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 0]
+✓ HIT na página 0
+TLB depois: [64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 0]
+
+--- Acesso 178 ---
+Endereço virtual: 3312 → Página: 0
+TLB antes: [64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 0]
+✓ HIT na página 0
+TLB depois: [64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 0]
+chamando acesso para B 4194304 
+
+
+--- Acesso 179 ---
+Endereço virtual: 4194304 → Página: 1024
+TLB antes: [64, 128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 0]
+✗ MISS COMPULSÓRIO na página 1024 (primeiro acesso)
+🚨 TLB CHEIA! Página 64 foi REMOVIDA
+✓ Página 1024 adicionada na TLB
+TLB depois: [128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 0, 1024]
+⚠️  ATENÇÃO: Página 64 foi removida e pode ser necessária novamente!
+
+--- Acesso 180 ---
+Endereço virtual: 4194308 → Página: 1024
+TLB antes: [128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 0, 1024]
+✓ HIT na página 1024
+TLB depois: [128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 0, 1024]
+
+--- Acesso 181 ---
+Endereço virtual: 4194312 → Página: 1024
+TLB antes: [128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 0, 1024]
+✓ HIT na página 1024
+TLB depois: [128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 0, 1024]
+
+--- Acesso 182 ---
+Endereço virtual: 4194316 → Página: 1024
+TLB antes: [128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 0, 1024]
+✓ HIT na página 1024
+TLB depois: [128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 0, 1024]
+
+--- Acesso 183 ---
+Endereço virtual: 4194320 → Página: 1024
+TLB antes: [128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 0, 1024]
+✓ HIT na página 1024
+TLB depois: [128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 0, 1024]
+
+--- Acesso 184 ---
+Endereço virtual: 4194324 → Página: 1024
+TLB antes: [128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 0, 1024]
+✓ HIT na página 1024
+TLB depois: [128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 0, 1024]
+Acessando K 64
+chamando acesso para A 256
+
+
+--- Acesso 185 ---
+Endereço virtual: 256 → Página: 0
+TLB antes: [128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 0, 1024]
+✓ HIT na página 0
+TLB depois: [128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 0]
+
+--- Acesso 186 ---
+Endereço virtual: 1280 → Página: 0
+TLB antes: [128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 0]
+✓ HIT na página 0
+TLB depois: [128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 0]
+
+--- Acesso 187 ---
+Endereço virtual: 2304 → Página: 0
+TLB antes: [128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 0]
+✓ HIT na página 0
+TLB depois: [128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 0]
+
+--- Acesso 188 ---
+Endereço virtual: 3328 → Página: 0
+TLB antes: [128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 0]
+✓ HIT na página 0
+TLB depois: [128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 0]
+chamando acesso para B 4456448 
+
+
+--- Acesso 189 ---
+Endereço virtual: 4456448 → Página: 1088
+TLB antes: [128, 192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 0]
+✗ MISS COMPULSÓRIO na página 1088 (primeiro acesso)
+🚨 TLB CHEIA! Página 128 foi REMOVIDA
+✓ Página 1088 adicionada na TLB
+TLB depois: [192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 0, 1088]
+⚠️  ATENÇÃO: Página 128 foi removida e pode ser necessária novamente!
+
+--- Acesso 190 ---
+Endereço virtual: 4456452 → Página: 1088
+TLB antes: [192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 0, 1088]
+✓ HIT na página 1088
+TLB depois: [192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 0, 1088]
+
+--- Acesso 191 ---
+Endereço virtual: 4456456 → Página: 1088
+TLB antes: [192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 0, 1088]
+✓ HIT na página 1088
+TLB depois: [192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 0, 1088]
+
+--- Acesso 192 ---
+Endereço virtual: 4456460 → Página: 1088
+TLB antes: [192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 0, 1088]
+✓ HIT na página 1088
+TLB depois: [192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 0, 1088]
+
+--- Acesso 193 ---
+Endereço virtual: 4456464 → Página: 1088
+TLB antes: [192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 0, 1088]
+✓ HIT na página 1088
+TLB depois: [192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 0, 1088]
+
+--- Acesso 194 ---
+Endereço virtual: 4456468 → Página: 1088
+TLB antes: [192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 0, 1088]
+✓ HIT na página 1088
+TLB depois: [192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 0, 1088]
+Acessando K 68
+chamando acesso para A 272
+
+
+--- Acesso 195 ---
+Endereço virtual: 272 → Página: 0
+TLB antes: [192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 0, 1088]
+✓ HIT na página 0
+TLB depois: [192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 0]
+
+--- Acesso 196 ---
+Endereço virtual: 1296 → Página: 0
+TLB antes: [192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 0]
+✓ HIT na página 0
+TLB depois: [192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 0]
+
+--- Acesso 197 ---
+Endereço virtual: 2320 → Página: 0
+TLB antes: [192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 0]
+✓ HIT na página 0
+TLB depois: [192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 0]
+
+--- Acesso 198 ---
+Endereço virtual: 3344 → Página: 0
+TLB antes: [192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 0]
+✓ HIT na página 0
+TLB depois: [192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 0]
+chamando acesso para B 4718592 
+
+
+--- Acesso 199 ---
+Endereço virtual: 4718592 → Página: 1152
+TLB antes: [192, 256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 0]
+✗ MISS COMPULSÓRIO na página 1152 (primeiro acesso)
+🚨 TLB CHEIA! Página 192 foi REMOVIDA
+✓ Página 1152 adicionada na TLB
+TLB depois: [256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 0, 1152]
+⚠️  ATENÇÃO: Página 192 foi removida e pode ser necessária novamente!
+
+--- Acesso 200 ---
+Endereço virtual: 4718596 → Página: 1152
+TLB antes: [256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 0, 1152]
+✓ HIT na página 1152
+TLB depois: [256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 0, 1152]
+
+--- Acesso 201 ---
+Endereço virtual: 4718600 → Página: 1152
+TLB antes: [256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 0, 1152]
+✓ HIT na página 1152
+TLB depois: [256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 0, 1152]
+
+--- Acesso 202 ---
+Endereço virtual: 4718604 → Página: 1152
+TLB antes: [256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 0, 1152]
+✓ HIT na página 1152
+TLB depois: [256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 0, 1152]
+
+--- Acesso 203 ---
+Endereço virtual: 4718608 → Página: 1152
+TLB antes: [256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 0, 1152]
+✓ HIT na página 1152
+TLB depois: [256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 0, 1152]
+
+--- Acesso 204 ---
+Endereço virtual: 4718612 → Página: 1152
+TLB antes: [256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 0, 1152]
+✓ HIT na página 1152
+TLB depois: [256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 0, 1152]
+Acessando K 72
+chamando acesso para A 288
+
+
+--- Acesso 205 ---
+Endereço virtual: 288 → Página: 0
+TLB antes: [256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 0, 1152]
+✓ HIT na página 0
+TLB depois: [256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 0]
+
+--- Acesso 206 ---
+Endereço virtual: 1312 → Página: 0
+TLB antes: [256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 0]
+✓ HIT na página 0
+TLB depois: [256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 0]
+
+--- Acesso 207 ---
+Endereço virtual: 2336 → Página: 0
+TLB antes: [256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 0]
+✓ HIT na página 0
+TLB depois: [256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 0]
+
+--- Acesso 208 ---
+Endereço virtual: 3360 → Página: 0
+TLB antes: [256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 0]
+✓ HIT na página 0
+TLB depois: [256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 0]
+chamando acesso para B 4980736 
+
+
+--- Acesso 209 ---
+Endereço virtual: 4980736 → Página: 1216
+TLB antes: [256, 320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 0]
+✗ MISS COMPULSÓRIO na página 1216 (primeiro acesso)
+🚨 TLB CHEIA! Página 256 foi REMOVIDA
+✓ Página 1216 adicionada na TLB
+TLB depois: [320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 0, 1216]
+⚠️  ATENÇÃO: Página 256 foi removida e pode ser necessária novamente!
+
+--- Acesso 210 ---
+Endereço virtual: 4980740 → Página: 1216
+TLB antes: [320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 0, 1216]
+✓ HIT na página 1216
+TLB depois: [320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 0, 1216]
+
+--- Acesso 211 ---
+Endereço virtual: 4980744 → Página: 1216
+TLB antes: [320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 0, 1216]
+✓ HIT na página 1216
+TLB depois: [320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 0, 1216]
+
+--- Acesso 212 ---
+Endereço virtual: 4980748 → Página: 1216
+TLB antes: [320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 0, 1216]
+✓ HIT na página 1216
+TLB depois: [320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 0, 1216]
+
+--- Acesso 213 ---
+Endereço virtual: 4980752 → Página: 1216
+TLB antes: [320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 0, 1216]
+✓ HIT na página 1216
+TLB depois: [320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 0, 1216]
+
+--- Acesso 214 ---
+Endereço virtual: 4980756 → Página: 1216
+TLB antes: [320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 0, 1216]
+✓ HIT na página 1216
+TLB depois: [320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 0, 1216]
+Acessando K 76
+chamando acesso para A 304
+
+
+--- Acesso 215 ---
+Endereço virtual: 304 → Página: 0
+TLB antes: [320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 0, 1216]
+✓ HIT na página 0
+TLB depois: [320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 0]
+
+--- Acesso 216 ---
+Endereço virtual: 1328 → Página: 0
+TLB antes: [320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 0]
+✓ HIT na página 0
+TLB depois: [320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 0]
+
+--- Acesso 217 ---
+Endereço virtual: 2352 → Página: 0
+TLB antes: [320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 0]
+✓ HIT na página 0
+TLB depois: [320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 0]
+
+--- Acesso 218 ---
+Endereço virtual: 3376 → Página: 0
+TLB antes: [320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 0]
+✓ HIT na página 0
+TLB depois: [320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 0]
+chamando acesso para B 5242880 
+
+
+--- Acesso 219 ---
+Endereço virtual: 5242880 → Página: 1280
+TLB antes: [320, 384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 0]
+✗ MISS COMPULSÓRIO na página 1280 (primeiro acesso)
+🚨 TLB CHEIA! Página 320 foi REMOVIDA
+✓ Página 1280 adicionada na TLB
+TLB depois: [384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 0, 1280]
+⚠️  ATENÇÃO: Página 320 foi removida e pode ser necessária novamente!
+
+--- Acesso 220 ---
+Endereço virtual: 5242884 → Página: 1280
+TLB antes: [384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 0, 1280]
+✓ HIT na página 1280
+TLB depois: [384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 0, 1280]
+
+--- Acesso 221 ---
+Endereço virtual: 5242888 → Página: 1280
+TLB antes: [384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 0, 1280]
+✓ HIT na página 1280
+TLB depois: [384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 0, 1280]
+
+--- Acesso 222 ---
+Endereço virtual: 5242892 → Página: 1280
+TLB antes: [384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 0, 1280]
+✓ HIT na página 1280
+TLB depois: [384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 0, 1280]
+
+--- Acesso 223 ---
+Endereço virtual: 5242896 → Página: 1280
+TLB antes: [384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 0, 1280]
+✓ HIT na página 1280
+TLB depois: [384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 0, 1280]
+
+--- Acesso 224 ---
+Endereço virtual: 5242900 → Página: 1280
+TLB antes: [384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 0, 1280]
+✓ HIT na página 1280
+TLB depois: [384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 0, 1280]
+Acessando K 80
+chamando acesso para A 320
+
+
+--- Acesso 225 ---
+Endereço virtual: 320 → Página: 0
+TLB antes: [384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 0, 1280]
+✓ HIT na página 0
+TLB depois: [384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 0]
+
+--- Acesso 226 ---
+Endereço virtual: 1344 → Página: 0
+TLB antes: [384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 0]
+✓ HIT na página 0
+TLB depois: [384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 0]
+
+--- Acesso 227 ---
+Endereço virtual: 2368 → Página: 0
+TLB antes: [384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 0]
+✓ HIT na página 0
+TLB depois: [384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 0]
+
+--- Acesso 228 ---
+Endereço virtual: 3392 → Página: 0
+TLB antes: [384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 0]
+✓ HIT na página 0
+TLB depois: [384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 0]
+chamando acesso para B 5505024 
+
+
+--- Acesso 229 ---
+Endereço virtual: 5505024 → Página: 1344
+TLB antes: [384, 448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 0]
+✗ MISS COMPULSÓRIO na página 1344 (primeiro acesso)
+🚨 TLB CHEIA! Página 384 foi REMOVIDA
+✓ Página 1344 adicionada na TLB
+TLB depois: [448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 0, 1344]
+⚠️  ATENÇÃO: Página 384 foi removida e pode ser necessária novamente!
+
+--- Acesso 230 ---
+Endereço virtual: 5505028 → Página: 1344
+TLB antes: [448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 0, 1344]
+✓ HIT na página 1344
+TLB depois: [448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 0, 1344]
+
+--- Acesso 231 ---
+Endereço virtual: 5505032 → Página: 1344
+TLB antes: [448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 0, 1344]
+✓ HIT na página 1344
+TLB depois: [448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 0, 1344]
+
+--- Acesso 232 ---
+Endereço virtual: 5505036 → Página: 1344
+TLB antes: [448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 0, 1344]
+✓ HIT na página 1344
+TLB depois: [448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 0, 1344]
+
+--- Acesso 233 ---
+Endereço virtual: 5505040 → Página: 1344
+TLB antes: [448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 0, 1344]
+✓ HIT na página 1344
+TLB depois: [448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 0, 1344]
+
+--- Acesso 234 ---
+Endereço virtual: 5505044 → Página: 1344
+TLB antes: [448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 0, 1344]
+✓ HIT na página 1344
+TLB depois: [448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 0, 1344]
+Acessando K 84
+chamando acesso para A 336
+
+
+--- Acesso 235 ---
+Endereço virtual: 336 → Página: 0
+TLB antes: [448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 0, 1344]
+✓ HIT na página 0
+TLB depois: [448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 0]
+
+--- Acesso 236 ---
+Endereço virtual: 1360 → Página: 0
+TLB antes: [448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 0]
+✓ HIT na página 0
+TLB depois: [448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 0]
+
+--- Acesso 237 ---
+Endereço virtual: 2384 → Página: 0
+TLB antes: [448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 0]
+✓ HIT na página 0
+TLB depois: [448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 0]
+
+--- Acesso 238 ---
+Endereço virtual: 3408 → Página: 0
+TLB antes: [448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 0]
+✓ HIT na página 0
+TLB depois: [448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 0]
+chamando acesso para B 5767168 
+
+
+--- Acesso 239 ---
+Endereço virtual: 5767168 → Página: 1408
+TLB antes: [448, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 0]
+✗ MISS COMPULSÓRIO na página 1408 (primeiro acesso)
+🚨 TLB CHEIA! Página 448 foi REMOVIDA
+✓ Página 1408 adicionada na TLB
+TLB depois: [512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 0, 1408]
+⚠️  ATENÇÃO: Página 448 foi removida e pode ser necessária novamente!
+
+--- Acesso 240 ---
+Endereço virtual: 5767172 → Página: 1408
+TLB antes: [512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 0, 1408]
+✓ HIT na página 1408
+TLB depois: [512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 0, 1408]
+
+--- Acesso 241 ---
+Endereço virtual: 5767176 → Página: 1408
+TLB antes: [512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 0, 1408]
+✓ HIT na página 1408
+TLB depois: [512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 0, 1408]
+
+--- Acesso 242 ---
+Endereço virtual: 5767180 → Página: 1408
+TLB antes: [512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 0, 1408]
+✓ HIT na página 1408
+TLB depois: [512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 0, 1408]
+
+--- Acesso 243 ---
+Endereço virtual: 5767184 → Página: 1408
+TLB antes: [512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 0, 1408]
+✓ HIT na página 1408
+TLB depois: [512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 0, 1408]
+
+--- Acesso 244 ---
+Endereço virtual: 5767188 → Página: 1408
+TLB antes: [512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 0, 1408]
+✓ HIT na página 1408
+TLB depois: [512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 0, 1408]
+Acessando K 88
+chamando acesso para A 352
+
+
+--- Acesso 245 ---
+Endereço virtual: 352 → Página: 0
+TLB antes: [512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 0, 1408]
+✓ HIT na página 0
+TLB depois: [512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 0]
+
+--- Acesso 246 ---
+Endereço virtual: 1376 → Página: 0
+TLB antes: [512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 0]
+✓ HIT na página 0
+TLB depois: [512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 0]
+
+--- Acesso 247 ---
+Endereço virtual: 2400 → Página: 0
+TLB antes: [512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 0]
+✓ HIT na página 0
+TLB depois: [512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 0]
+
+--- Acesso 248 ---
+Endereço virtual: 3424 → Página: 0
+TLB antes: [512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 0]
+✓ HIT na página 0
+TLB depois: [512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 0]
+chamando acesso para B 6029312 
+
+
+--- Acesso 249 ---
+Endereço virtual: 6029312 → Página: 1472
+TLB antes: [512, 576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 0]
+✗ MISS COMPULSÓRIO na página 1472 (primeiro acesso)
+🚨 TLB CHEIA! Página 512 foi REMOVIDA
+✓ Página 1472 adicionada na TLB
+TLB depois: [576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 0, 1472]
+⚠️  ATENÇÃO: Página 512 foi removida e pode ser necessária novamente!
+
+--- Acesso 250 ---
+Endereço virtual: 6029316 → Página: 1472
+TLB antes: [576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 0, 1472]
+✓ HIT na página 1472
+TLB depois: [576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 0, 1472]
+
+--- Acesso 251 ---
+Endereço virtual: 6029320 → Página: 1472
+TLB antes: [576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 0, 1472]
+✓ HIT na página 1472
+TLB depois: [576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 0, 1472]
+
+--- Acesso 252 ---
+Endereço virtual: 6029324 → Página: 1472
+TLB antes: [576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 0, 1472]
+✓ HIT na página 1472
+TLB depois: [576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 0, 1472]
+
+--- Acesso 253 ---
+Endereço virtual: 6029328 → Página: 1472
+TLB antes: [576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 0, 1472]
+✓ HIT na página 1472
+TLB depois: [576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 0, 1472]
+
+--- Acesso 254 ---
+Endereço virtual: 6029332 → Página: 1472
+TLB antes: [576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 0, 1472]
+✓ HIT na página 1472
+TLB depois: [576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 0, 1472]
+Acessando K 92
+chamando acesso para A 368
+
+
+--- Acesso 255 ---
+Endereço virtual: 368 → Página: 0
+TLB antes: [576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 0, 1472]
+✓ HIT na página 0
+TLB depois: [576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 0]
+
+--- Acesso 256 ---
+Endereço virtual: 1392 → Página: 0
+TLB antes: [576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 0]
+✓ HIT na página 0
+TLB depois: [576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 0]
+
+--- Acesso 257 ---
+Endereço virtual: 2416 → Página: 0
+TLB antes: [576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 0]
+✓ HIT na página 0
+TLB depois: [576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 0]
+
+--- Acesso 258 ---
+Endereço virtual: 3440 → Página: 0
+TLB antes: [576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 0]
+✓ HIT na página 0
+TLB depois: [576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 0]
+chamando acesso para B 6291456 
+
+
+--- Acesso 259 ---
+Endereço virtual: 6291456 → Página: 1536
+TLB antes: [576, 640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 0]
+✗ MISS COMPULSÓRIO na página 1536 (primeiro acesso)
+🚨 TLB CHEIA! Página 576 foi REMOVIDA
+✓ Página 1536 adicionada na TLB
+TLB depois: [640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 0, 1536]
+⚠️  ATENÇÃO: Página 576 foi removida e pode ser necessária novamente!
+
+--- Acesso 260 ---
+Endereço virtual: 6291460 → Página: 1536
+TLB antes: [640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 0, 1536]
+✓ HIT na página 1536
+TLB depois: [640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 0, 1536]
+
+--- Acesso 261 ---
+Endereço virtual: 6291464 → Página: 1536
+TLB antes: [640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 0, 1536]
+✓ HIT na página 1536
+TLB depois: [640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 0, 1536]
+
+--- Acesso 262 ---
+Endereço virtual: 6291468 → Página: 1536
+TLB antes: [640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 0, 1536]
+✓ HIT na página 1536
+TLB depois: [640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 0, 1536]
+
+--- Acesso 263 ---
+Endereço virtual: 6291472 → Página: 1536
+TLB antes: [640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 0, 1536]
+✓ HIT na página 1536
+TLB depois: [640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 0, 1536]
+
+--- Acesso 264 ---
+Endereço virtual: 6291476 → Página: 1536
+TLB antes: [640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 0, 1536]
+✓ HIT na página 1536
+TLB depois: [640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 0, 1536]
+Acessando K 96
+chamando acesso para A 384
+
+
+--- Acesso 265 ---
+Endereço virtual: 384 → Página: 0
+TLB antes: [640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 0, 1536]
+✓ HIT na página 0
+TLB depois: [640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 0]
+
+--- Acesso 266 ---
+Endereço virtual: 1408 → Página: 0
+TLB antes: [640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 0]
+✓ HIT na página 0
+TLB depois: [640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 0]
+
+--- Acesso 267 ---
+Endereço virtual: 2432 → Página: 0
+TLB antes: [640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 0]
+✓ HIT na página 0
+TLB depois: [640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 0]
+
+--- Acesso 268 ---
+Endereço virtual: 3456 → Página: 0
+TLB antes: [640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 0]
+✓ HIT na página 0
+TLB depois: [640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 0]
+chamando acesso para B 6553600 
+
+
+--- Acesso 269 ---
+Endereço virtual: 6553600 → Página: 1600
+TLB antes: [640, 704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 0]
+✗ MISS COMPULSÓRIO na página 1600 (primeiro acesso)
+🚨 TLB CHEIA! Página 640 foi REMOVIDA
+✓ Página 1600 adicionada na TLB
+TLB depois: [704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 0, 1600]
+⚠️  ATENÇÃO: Página 640 foi removida e pode ser necessária novamente!
+
+--- Acesso 270 ---
+Endereço virtual: 6553604 → Página: 1600
+TLB antes: [704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 0, 1600]
+✓ HIT na página 1600
+TLB depois: [704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 0, 1600]
+
+--- Acesso 271 ---
+Endereço virtual: 6553608 → Página: 1600
+TLB antes: [704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 0, 1600]
+✓ HIT na página 1600
+TLB depois: [704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 0, 1600]
+
+--- Acesso 272 ---
+Endereço virtual: 6553612 → Página: 1600
+TLB antes: [704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 0, 1600]
+✓ HIT na página 1600
+TLB depois: [704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 0, 1600]
+
+--- Acesso 273 ---
+Endereço virtual: 6553616 → Página: 1600
+TLB antes: [704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 0, 1600]
+✓ HIT na página 1600
+TLB depois: [704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 0, 1600]
+
+--- Acesso 274 ---
+Endereço virtual: 6553620 → Página: 1600
+TLB antes: [704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 0, 1600]
+✓ HIT na página 1600
+TLB depois: [704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 0, 1600]
+Acessando K 100
+chamando acesso para A 400
+
+
+--- Acesso 275 ---
+Endereço virtual: 400 → Página: 0
+TLB antes: [704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 0, 1600]
+✓ HIT na página 0
+TLB depois: [704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 0]
+
+--- Acesso 276 ---
+Endereço virtual: 1424 → Página: 0
+TLB antes: [704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 0]
+✓ HIT na página 0
+TLB depois: [704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 0]
+
+--- Acesso 277 ---
+Endereço virtual: 2448 → Página: 0
+TLB antes: [704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 0]
+✓ HIT na página 0
+TLB depois: [704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 0]
+
+--- Acesso 278 ---
+Endereço virtual: 3472 → Página: 0
+TLB antes: [704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 0]
+✓ HIT na página 0
+TLB depois: [704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 0]
+chamando acesso para B 6815744 
+
+
+--- Acesso 279 ---
+Endereço virtual: 6815744 → Página: 1664
+TLB antes: [704, 768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 0]
+✗ MISS COMPULSÓRIO na página 1664 (primeiro acesso)
+🚨 TLB CHEIA! Página 704 foi REMOVIDA
+✓ Página 1664 adicionada na TLB
+TLB depois: [768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 0, 1664]
+⚠️  ATENÇÃO: Página 704 foi removida e pode ser necessária novamente!
+
+--- Acesso 280 ---
+Endereço virtual: 6815748 → Página: 1664
+TLB antes: [768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 0, 1664]
+✓ HIT na página 1664
+TLB depois: [768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 0, 1664]
+
+--- Acesso 281 ---
+Endereço virtual: 6815752 → Página: 1664
+TLB antes: [768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 0, 1664]
+✓ HIT na página 1664
+TLB depois: [768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 0, 1664]
+
+--- Acesso 282 ---
+Endereço virtual: 6815756 → Página: 1664
+TLB antes: [768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 0, 1664]
+✓ HIT na página 1664
+TLB depois: [768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 0, 1664]
+
+--- Acesso 283 ---
+Endereço virtual: 6815760 → Página: 1664
+TLB antes: [768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 0, 1664]
+✓ HIT na página 1664
+TLB depois: [768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 0, 1664]
+
+--- Acesso 284 ---
+Endereço virtual: 6815764 → Página: 1664
+TLB antes: [768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 0, 1664]
+✓ HIT na página 1664
+TLB depois: [768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 0, 1664]
+Acessando K 104
+chamando acesso para A 416
+
+
+--- Acesso 285 ---
+Endereço virtual: 416 → Página: 0
+TLB antes: [768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 0, 1664]
+✓ HIT na página 0
+TLB depois: [768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 0]
+
+--- Acesso 286 ---
+Endereço virtual: 1440 → Página: 0
+TLB antes: [768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 0]
+✓ HIT na página 0
+TLB depois: [768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 0]
+
+--- Acesso 287 ---
+Endereço virtual: 2464 → Página: 0
+TLB antes: [768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 0]
+✓ HIT na página 0
+TLB depois: [768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 0]
+
+--- Acesso 288 ---
+Endereço virtual: 3488 → Página: 0
+TLB antes: [768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 0]
+✓ HIT na página 0
+TLB depois: [768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 0]
+chamando acesso para B 7077888 
+
+
+--- Acesso 289 ---
+Endereço virtual: 7077888 → Página: 1728
+TLB antes: [768, 832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 0]
+✗ MISS COMPULSÓRIO na página 1728 (primeiro acesso)
+🚨 TLB CHEIA! Página 768 foi REMOVIDA
+✓ Página 1728 adicionada na TLB
+TLB depois: [832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 0, 1728]
+⚠️  ATENÇÃO: Página 768 foi removida e pode ser necessária novamente!
+
+--- Acesso 290 ---
+Endereço virtual: 7077892 → Página: 1728
+TLB antes: [832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 0, 1728]
+✓ HIT na página 1728
+TLB depois: [832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 0, 1728]
+
+--- Acesso 291 ---
+Endereço virtual: 7077896 → Página: 1728
+TLB antes: [832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 0, 1728]
+✓ HIT na página 1728
+TLB depois: [832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 0, 1728]
+
+--- Acesso 292 ---
+Endereço virtual: 7077900 → Página: 1728
+TLB antes: [832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 0, 1728]
+✓ HIT na página 1728
+TLB depois: [832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 0, 1728]
+
+--- Acesso 293 ---
+Endereço virtual: 7077904 → Página: 1728
+TLB antes: [832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 0, 1728]
+✓ HIT na página 1728
+TLB depois: [832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 0, 1728]
+
+--- Acesso 294 ---
+Endereço virtual: 7077908 → Página: 1728
+TLB antes: [832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 0, 1728]
+✓ HIT na página 1728
+TLB depois: [832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 0, 1728]
+Acessando K 108
+chamando acesso para A 432
+
+
+--- Acesso 295 ---
+Endereço virtual: 432 → Página: 0
+TLB antes: [832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 0, 1728]
+✓ HIT na página 0
+TLB depois: [832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 0]
+
+--- Acesso 296 ---
+Endereço virtual: 1456 → Página: 0
+TLB antes: [832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 0]
+✓ HIT na página 0
+TLB depois: [832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 0]
+
+--- Acesso 297 ---
+Endereço virtual: 2480 → Página: 0
+TLB antes: [832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 0]
+✓ HIT na página 0
+TLB depois: [832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 0]
+
+--- Acesso 298 ---
+Endereço virtual: 3504 → Página: 0
+TLB antes: [832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 0]
+✓ HIT na página 0
+TLB depois: [832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 0]
+chamando acesso para B 7340032 
+
+
+--- Acesso 299 ---
+Endereço virtual: 7340032 → Página: 1792
+TLB antes: [832, 896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 0]
+✗ MISS COMPULSÓRIO na página 1792 (primeiro acesso)
+🚨 TLB CHEIA! Página 832 foi REMOVIDA
+✓ Página 1792 adicionada na TLB
+TLB depois: [896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 0, 1792]
+⚠️  ATENÇÃO: Página 832 foi removida e pode ser necessária novamente!
+
+--- Acesso 300 ---
+Endereço virtual: 7340036 → Página: 1792
+TLB antes: [896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 0, 1792]
+✓ HIT na página 1792
+TLB depois: [896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 0, 1792]
+
+--- Acesso 301 ---
+Endereço virtual: 7340040 → Página: 1792
+TLB antes: [896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 0, 1792]
+✓ HIT na página 1792
+TLB depois: [896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 0, 1792]
+
+--- Acesso 302 ---
+Endereço virtual: 7340044 → Página: 1792
+TLB antes: [896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 0, 1792]
+✓ HIT na página 1792
+TLB depois: [896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 0, 1792]
+
+--- Acesso 303 ---
+Endereço virtual: 7340048 → Página: 1792
+TLB antes: [896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 0, 1792]
+✓ HIT na página 1792
+TLB depois: [896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 0, 1792]
+
+--- Acesso 304 ---
+Endereço virtual: 7340052 → Página: 1792
+TLB antes: [896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 0, 1792]
+✓ HIT na página 1792
+TLB depois: [896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 0, 1792]
+Acessando K 112
+chamando acesso para A 448
+
+
+--- Acesso 305 ---
+Endereço virtual: 448 → Página: 0
+TLB antes: [896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 0, 1792]
+✓ HIT na página 0
+TLB depois: [896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 0]
+
+--- Acesso 306 ---
+Endereço virtual: 1472 → Página: 0
+TLB antes: [896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 0]
+✓ HIT na página 0
+TLB depois: [896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 0]
+
+--- Acesso 307 ---
+Endereço virtual: 2496 → Página: 0
+TLB antes: [896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 0]
+✓ HIT na página 0
+TLB depois: [896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 0]
+
+--- Acesso 308 ---
+Endereço virtual: 3520 → Página: 0
+TLB antes: [896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 0]
+✓ HIT na página 0
+TLB depois: [896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 0]
+chamando acesso para B 7602176 
+
+
+--- Acesso 309 ---
+Endereço virtual: 7602176 → Página: 1856
+TLB antes: [896, 960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 0]
+✗ MISS COMPULSÓRIO na página 1856 (primeiro acesso)
+🚨 TLB CHEIA! Página 896 foi REMOVIDA
+✓ Página 1856 adicionada na TLB
+TLB depois: [960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 0, 1856]
+⚠️  ATENÇÃO: Página 896 foi removida e pode ser necessária novamente!
+
+--- Acesso 310 ---
+Endereço virtual: 7602180 → Página: 1856
+TLB antes: [960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 0, 1856]
+✓ HIT na página 1856
+TLB depois: [960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 0, 1856]
+
+--- Acesso 311 ---
+Endereço virtual: 7602184 → Página: 1856
+TLB antes: [960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 0, 1856]
+✓ HIT na página 1856
+TLB depois: [960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 0, 1856]
+
+--- Acesso 312 ---
+Endereço virtual: 7602188 → Página: 1856
+TLB antes: [960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 0, 1856]
+✓ HIT na página 1856
+TLB depois: [960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 0, 1856]
+
+--- Acesso 313 ---
+Endereço virtual: 7602192 → Página: 1856
+TLB antes: [960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 0, 1856]
+✓ HIT na página 1856
+TLB depois: [960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 0, 1856]
+
+--- Acesso 314 ---
+Endereço virtual: 7602196 → Página: 1856
+TLB antes: [960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 0, 1856]
+✓ HIT na página 1856
+TLB depois: [960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 0, 1856]
+Acessando K 116
+chamando acesso para A 464
+
+
+--- Acesso 315 ---
+Endereço virtual: 464 → Página: 0
+TLB antes: [960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 0, 1856]
+✓ HIT na página 0
+TLB depois: [960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 0]
+
+--- Acesso 316 ---
+Endereço virtual: 1488 → Página: 0
+TLB antes: [960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 0]
+✓ HIT na página 0
+TLB depois: [960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 0]
+
+--- Acesso 317 ---
+Endereço virtual: 2512 → Página: 0
+TLB antes: [960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 0]
+✓ HIT na página 0
+TLB depois: [960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 0]
+
+--- Acesso 318 ---
+Endereço virtual: 3536 → Página: 0
+TLB antes: [960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 0]
+✓ HIT na página 0
+TLB depois: [960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 0]
+chamando acesso para B 7864320 
+
+
+--- Acesso 319 ---
+Endereço virtual: 7864320 → Página: 1920
+TLB antes: [960, 1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 0]
+✗ MISS COMPULSÓRIO na página 1920 (primeiro acesso)
+🚨 TLB CHEIA! Página 960 foi REMOVIDA
+✓ Página 1920 adicionada na TLB
+TLB depois: [1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 0, 1920]
+⚠️  ATENÇÃO: Página 960 foi removida e pode ser necessária novamente!
+
+--- Acesso 320 ---
+Endereço virtual: 7864324 → Página: 1920
+TLB antes: [1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 0, 1920]
+✓ HIT na página 1920
+TLB depois: [1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 0, 1920]
+
+--- Acesso 321 ---
+Endereço virtual: 7864328 → Página: 1920
+TLB antes: [1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 0, 1920]
+✓ HIT na página 1920
+TLB depois: [1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 0, 1920]
+
+--- Acesso 322 ---
+Endereço virtual: 7864332 → Página: 1920
+TLB antes: [1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 0, 1920]
+✓ HIT na página 1920
+TLB depois: [1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 0, 1920]
+
+--- Acesso 323 ---
+Endereço virtual: 7864336 → Página: 1920
+TLB antes: [1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 0, 1920]
+✓ HIT na página 1920
+TLB depois: [1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 0, 1920]
+
+--- Acesso 324 ---
+Endereço virtual: 7864340 → Página: 1920
+TLB antes: [1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 0, 1920]
+✓ HIT na página 1920
+TLB depois: [1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 0, 1920]
+Acessando K 120
+chamando acesso para A 480
+
+
+--- Acesso 325 ---
+Endereço virtual: 480 → Página: 0
+TLB antes: [1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 0, 1920]
+✓ HIT na página 0
+TLB depois: [1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 0]
+
+--- Acesso 326 ---
+Endereço virtual: 1504 → Página: 0
+TLB antes: [1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 0]
+✓ HIT na página 0
+TLB depois: [1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 0]
+
+--- Acesso 327 ---
+Endereço virtual: 2528 → Página: 0
+TLB antes: [1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 0]
+✓ HIT na página 0
+TLB depois: [1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 0]
+
+--- Acesso 328 ---
+Endereço virtual: 3552 → Página: 0
+TLB antes: [1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 0]
+✓ HIT na página 0
+TLB depois: [1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 0]
+chamando acesso para B 8126464 
+
+
+--- Acesso 329 ---
+Endereço virtual: 8126464 → Página: 1984
+TLB antes: [1024, 1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 0]
+✗ MISS COMPULSÓRIO na página 1984 (primeiro acesso)
+🚨 TLB CHEIA! Página 1024 foi REMOVIDA
+✓ Página 1984 adicionada na TLB
+TLB depois: [1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 0, 1984]
+⚠️  ATENÇÃO: Página 1024 foi removida e pode ser necessária novamente!
+
+--- Acesso 330 ---
+Endereço virtual: 8126468 → Página: 1984
+TLB antes: [1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 0, 1984]
+✓ HIT na página 1984
+TLB depois: [1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 0, 1984]
+
+--- Acesso 331 ---
+Endereço virtual: 8126472 → Página: 1984
+TLB antes: [1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 0, 1984]
+✓ HIT na página 1984
+TLB depois: [1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 0, 1984]
+
+--- Acesso 332 ---
+Endereço virtual: 8126476 → Página: 1984
+TLB antes: [1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 0, 1984]
+✓ HIT na página 1984
+TLB depois: [1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 0, 1984]
+
+--- Acesso 333 ---
+Endereço virtual: 8126480 → Página: 1984
+TLB antes: [1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 0, 1984]
+✓ HIT na página 1984
+TLB depois: [1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 0, 1984]
+
+--- Acesso 334 ---
+Endereço virtual: 8126484 → Página: 1984
+TLB antes: [1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 0, 1984]
+✓ HIT na página 1984
+TLB depois: [1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 0, 1984]
+Acessando K 124
+chamando acesso para A 496
+
+
+--- Acesso 335 ---
+Endereço virtual: 496 → Página: 0
+TLB antes: [1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 0, 1984]
+✓ HIT na página 0
+TLB depois: [1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0]
+
+--- Acesso 336 ---
+Endereço virtual: 1520 → Página: 0
+TLB antes: [1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0]
+✓ HIT na página 0
+TLB depois: [1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0]
+
+--- Acesso 337 ---
+Endereço virtual: 2544 → Página: 0
+TLB antes: [1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0]
+✓ HIT na página 0
+TLB depois: [1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0]
+
+--- Acesso 338 ---
+Endereço virtual: 3568 → Página: 0
+TLB antes: [1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0]
+✓ HIT na página 0
+TLB depois: [1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0]
+chamando acesso para B 8388608 
+
+
+--- Acesso 339 ---
+Endereço virtual: 8388608 → Página: 2048
+TLB antes: [1088, 1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0]
+✗ MISS COMPULSÓRIO na página 2048 (primeiro acesso)
+🚨 TLB CHEIA! Página 1088 foi REMOVIDA
+✓ Página 2048 adicionada na TLB
+TLB depois: [1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048]
+⚠️  ATENÇÃO: Página 1088 foi removida e pode ser necessária novamente!
+
+--- Acesso 340 ---
+Endereço virtual: 8388612 → Página: 2048
+TLB antes: [1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048]
+✓ HIT na página 2048
+TLB depois: [1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048]
+
+--- Acesso 341 ---
+Endereço virtual: 8388616 → Página: 2048
+TLB antes: [1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048]
+✓ HIT na página 2048
+TLB depois: [1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048]
+
+--- Acesso 342 ---
+Endereço virtual: 8388620 → Página: 2048
+TLB antes: [1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048]
+✓ HIT na página 2048
+TLB depois: [1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048]
+
+--- Acesso 343 ---
+Endereço virtual: 8388624 → Página: 2048
+TLB antes: [1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048]
+✓ HIT na página 2048
+TLB depois: [1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048]
+
+--- Acesso 344 ---
+Endereço virtual: 8388628 → Página: 2048
+TLB antes: [1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048]
+✓ HIT na página 2048
+TLB depois: [1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048]
+chamando acesso para C 17039360 
+
+
+--- Acesso 345 ---
+Endereço virtual: 17039360 → Página: 4160
+TLB antes: [1152, 1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048]
+✗ MISS DE CAPACIDADE na página 4160 (já foi removida antes!)
+🚨 TLB CHEIA! Página 1152 foi REMOVIDA
+✓ Página 4160 adicionada na TLB
+TLB depois: [1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160]
+⚠️  ATENÇÃO: Página 1152 foi removida e pode ser necessária novamente!
+
+--- Acesso 346 ---
+Endereço virtual: 17039376 → Página: 4160
+TLB antes: [1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160]
+✓ HIT na página 4160
+TLB depois: [1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160]
+
+--- Acesso 347 ---
+Endereço virtual: 17039392 → Página: 4160
+TLB antes: [1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160]
+✓ HIT na página 4160
+TLB depois: [1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160]
+
+--- Acesso 348 ---
+Endereço virtual: 17039408 → Página: 4160
+TLB antes: [1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160]
+✓ HIT na página 4160
+TLB depois: [1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160]
+
+--- Acesso 349 ---
+Endereço virtual: 17039424 → Página: 4160
+TLB antes: [1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160]
+✓ HIT na página 4160
+TLB depois: [1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160]
+
+--- Acesso 350 ---
+Endereço virtual: 17039440 → Página: 4160
+TLB antes: [1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160]
+✓ HIT na página 4160
+TLB depois: [1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160]
+
+--- Acesso 351 ---
+Endereço virtual: 17104896 → Página: 4176
+TLB antes: [1216, 1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160]
+✗ MISS DE CAPACIDADE na página 4176 (já foi removida antes!)
+🚨 TLB CHEIA! Página 1216 foi REMOVIDA
+✓ Página 4176 adicionada na TLB
+TLB depois: [1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176]
+⚠️  ATENÇÃO: Página 1216 foi removida e pode ser necessária novamente!
+
+--- Acesso 352 ---
+Endereço virtual: 17104912 → Página: 4176
+TLB antes: [1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176]
+✓ HIT na página 4176
+TLB depois: [1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176]
+
+--- Acesso 353 ---
+Endereço virtual: 17104928 → Página: 4176
+TLB antes: [1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176]
+✓ HIT na página 4176
+TLB depois: [1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176]
+
+--- Acesso 354 ---
+Endereço virtual: 17104944 → Página: 4176
+TLB antes: [1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176]
+✓ HIT na página 4176
+TLB depois: [1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176]
+
+--- Acesso 355 ---
+Endereço virtual: 17104960 → Página: 4176
+TLB antes: [1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176]
+✓ HIT na página 4176
+TLB depois: [1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176]
+
+--- Acesso 356 ---
+Endereço virtual: 17104976 → Página: 4176
+TLB antes: [1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176]
+✓ HIT na página 4176
+TLB depois: [1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176]
+
+--- Acesso 357 ---
+Endereço virtual: 17170432 → Página: 4192
+TLB antes: [1280, 1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176]
+✗ MISS DE CAPACIDADE na página 4192 (já foi removida antes!)
+🚨 TLB CHEIA! Página 1280 foi REMOVIDA
+✓ Página 4192 adicionada na TLB
+TLB depois: [1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176, 4192]
+⚠️  ATENÇÃO: Página 1280 foi removida e pode ser necessária novamente!
+
+--- Acesso 358 ---
+Endereço virtual: 17170448 → Página: 4192
+TLB antes: [1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176, 4192]
+✓ HIT na página 4192
+TLB depois: [1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176, 4192]
+
+--- Acesso 359 ---
+Endereço virtual: 17170464 → Página: 4192
+TLB antes: [1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176, 4192]
+✓ HIT na página 4192
+TLB depois: [1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176, 4192]
+
+--- Acesso 360 ---
+Endereço virtual: 17170480 → Página: 4192
+TLB antes: [1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176, 4192]
+✓ HIT na página 4192
+TLB depois: [1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176, 4192]
+
+--- Acesso 361 ---
+Endereço virtual: 17170496 → Página: 4192
+TLB antes: [1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176, 4192]
+✓ HIT na página 4192
+TLB depois: [1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176, 4192]
+
+--- Acesso 362 ---
+Endereço virtual: 17170512 → Página: 4192
+TLB antes: [1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176, 4192]
+✓ HIT na página 4192
+TLB depois: [1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176, 4192]
+
+--- Acesso 363 ---
+Endereço virtual: 17235968 → Página: 4208
+TLB antes: [1344, 1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176, 4192]
+✗ MISS DE CAPACIDADE na página 4208 (já foi removida antes!)
+🚨 TLB CHEIA! Página 1344 foi REMOVIDA
+✓ Página 4208 adicionada na TLB
+TLB depois: [1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176, 4192, 4208]
+⚠️  ATENÇÃO: Página 1344 foi removida e pode ser necessária novamente!
+
+--- Acesso 364 ---
+Endereço virtual: 17235984 → Página: 4208
+TLB antes: [1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176, 4192, 4208]
+✓ HIT na página 4208
+TLB depois: [1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176, 4192, 4208]
+
+--- Acesso 365 ---
+Endereço virtual: 17236000 → Página: 4208
+TLB antes: [1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176, 4192, 4208]
+✓ HIT na página 4208
+TLB depois: [1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176, 4192, 4208]
+
+--- Acesso 366 ---
+Endereço virtual: 17236016 → Página: 4208
+TLB antes: [1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176, 4192, 4208]
+✓ HIT na página 4208
+TLB depois: [1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176, 4192, 4208]
+
+--- Acesso 367 ---
+Endereço virtual: 17236032 → Página: 4208
+TLB antes: [1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176, 4192, 4208]
+✓ HIT na página 4208
+TLB depois: [1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176, 4192, 4208]
+
+--- Acesso 368 ---
+Endereço virtual: 17236048 → Página: 4208
+TLB antes: [1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176, 4192, 4208]
+✓ HIT na página 4208
+TLB depois: [1408, 1472, 1536, 1600, 1664, 1728, 1792, 1856, 1920, 1984, 0, 2048, 4160, 4176, 4192, 4208]

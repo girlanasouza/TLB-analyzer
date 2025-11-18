@@ -1,0 +1,88 @@
+Iniciando simulação (modelo COM packing)...
+TLB entries: 16  Page size: 4096  bytes
+
+== Estatísticas da fase: Packing A ==
+Acessos: 32,768
+Hits:    32,720 (99.85%)
+Misses:  48 (0.15%)
+  - Compulsórios: 48
+  - Capacidade:   0
+
+== Estatísticas da fase: Packing B ==
+Acessos: 4,194,304
+Hits:    4,190,208 (99.90%)
+Misses:  4,096 (0.10%)
+  - Compulsórios: 4,096
+  - Capacidade:   0
+
+== Estatísticas da fase: Microkernel ==
+Acessos: 2,010,752
+Hits:    1,983,429 (98.64%)
+Misses:  27,323 (1.36%)
+  - Compulsórios: 512
+  - Capacidade:   26,811
+
+== Estatísticas da fase: Packing A ==
+Acessos: 32,768
+Hits:    32,720 (99.85%)
+Misses:  48 (0.15%)
+  - Compulsórios: 32
+  - Capacidade:   16
+
+== Estatísticas da fase: Packing B ==
+Acessos: 4,194,304
+Hits:    4,190,208 (99.90%)
+Misses:  4,096 (0.10%)
+  - Compulsórios: 0
+  - Capacidade:   4,096
+
+== Estatísticas da fase: Microkernel ==
+Acessos: 2,010,752
+Hits:    1,983,429 (98.64%)
+Misses:  27,323 (1.36%)
+  - Compulsórios: 512
+  - Capacidade:   26,811
+
+== Estatísticas da fase: Packing A ==
+Acessos: 32,768
+Hits:    32,720 (99.85%)
+Misses:  48 (0.15%)
+  - Compulsórios: 0
+  - Capacidade:   48
+
+== Estatísticas da fase: Packing B ==
+Acessos: 4,194,304
+Hits:    4,190,208 (99.90%)
+Misses:  4,096 (0.10%)
+  - Compulsórios: 2,048
+  - Capacidade:   2,048
+
+== Estatísticas da fase: Microkernel ==
+Acessos: 2,010,752
+Hits:    1,983,429 (98.64%)
+Misses:  27,323 (1.36%)
+  - Compulsórios: 0
+  - Capacidade:   27,323
+
+== Estatísticas da fase: Packing A ==
+Acessos: 32,768
+Hits:    32,720 (99.85%)
+Misses:  48 (0.15%)
+  - Compulsórios: 0
+  - Capacidade:   48
+
+== Estatísticas da fase: Packing B ==
+Acessos: 4,194,304
+Hits:    4,190,208 (99.90%)
+Misses:  4,096 (0.10%)
+  - Compulsórios: 0
+  - Capacidade:   4,096
+
+== Estatísticas da fase: Microkernel ==
+Acessos: 2,010,752
+Hits:    1,983,429 (98.64%)
+Misses:  27,323 (1.36%)
+  - Compulsórios: 0
+  - Capacidade:   27,323
+
+Simulação Concluída (com packing)!
